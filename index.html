@@ -1,9 +1,12 @@
 <!doctype html>
 <html lang="ru">
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <link rel="icon" href="data:," /><title>Кабинет покупателя · Гектор</title>
-  <link rel="stylesheet" href="style.css" />
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="data:," />
+    <title>Кабинет покупателя · Гектор</title>
+    <link rel="stylesheet" href="style.css?v=2" />
+  </head>
   <body>
     <header>
       <div class="wrap bar">
@@ -16,23 +19,23 @@
         <span class="sub">Кабинет покупателя</span>
         <label
           >Сценарий
-          <select id="state" aria-label="Сценарий заявки">
-            <option>Заявка принята</option>
-            <option selected>Подбор товаров</option>
-            <option>Подбор завершён</option>
-            <option>Счёт оплачен</option>
+          <select disabled id="state" aria-label="Сценарий заявки">
+            <option value="received">Заявка принята</option>
+            <option value="matching" selected>Подбор товаров</option>
+            <option value="ready">Подбор завершён</option>
+            <option value="paid">Счёт оплачен</option>
           </select></label
         >
       </div>
     </header>
     <main class="wrap">
       <h1>Заявка <span id="number"></span></h1>
-      <details>
+      <details hidden>
         <summary id="buyer"></summary>
         <div id="payer"></div>
       </details>
-      <div id="summary" aria-live="polite"></div>
-      <section id="goods">
+      <div id="summary" aria-live="polite"><p>Загружаем заявку…</p></div>
+      <section hidden id="goods">
         <div class="tools">
           <h2>Состав заявки</h2>
           <div id="filters" role="group" aria-label="Фильтр позиций"></div>
@@ -46,6 +49,6 @@
       </section>
       <footer>Гектор · Кабинет покупателя <span>Учебные данные</span></footer>
     </main>
-    <script type="module" src="app.js"></script>
+    <script type="module" src="app.js?v=2"></script>
   </body>
 </html>

@@ -251,6 +251,10 @@ strong,
   font-weight: 600;
   width: fit-content;
 }
+.excluded {
+  color: var(--muted);
+  background: #eef1f7;
+}
 .paid {
   background: #dff7ef;
   color: #006543;
@@ -284,7 +288,6 @@ strong,
 }
 #goods {
   scroll-margin: 12px;
-  overflow: hidden;
 }
 .tools {
   padding: 22px 26px;
@@ -314,6 +317,10 @@ button:disabled {
   font-variant-numeric: tabular-nums;
 }
 .legend {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  box-shadow: 0 1px var(--line);
   background: #f8faff;
   font-size: 13px;
   padding-block: 12px;
@@ -338,6 +345,9 @@ em {
 }
 .row small {
   display: none;
+}
+article:last-child {
+  border-radius: 0 0 18px 18px;
 }
 article:hover {
   background: #fafcff;
@@ -414,15 +424,17 @@ footer {
 }
 @media (max-width: 600px) {
   .bar {
-    min-height: 62px;
+    min-height: 68px;
   }
   label {
-    font-size: 0;
+    display: grid;
+    font-size: 11px;
     gap: 0;
   }
   select {
     font-size: 13px;
-    max-width: 49vw;
+    max-width: 52vw;
+    padding: 6px;
   }
   .brand {
     font-size: 21px;
@@ -480,6 +492,9 @@ footer {
   button {
     font-size: 12px;
     padding: 10px 6px;
+  }
+  #filters button {
+    min-height: 44px;
   }
   .tools,
   article.row {
