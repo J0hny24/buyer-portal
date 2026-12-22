@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" href="data:," /><title>Кабинет покупателя · Гектор</title>
+  <link rel="stylesheet" href="style.css" />
+  <body>
+    <header>
+      <div class="wrap bar">
+        <div class="brand">
+          <svg width="35" height="36" viewBox="0 0 36 36" aria-hidden="true">
+            <path fill="#2657ed" d="M1 10 18 0l17 10-17 10-9-5v16l-8-5z" />
+            <path fill="#142754" d="m12 20 6 4 17-10v9l-17 10-6-4z" /></svg
+          >Гектор
+        </div>
+        <span class="sub">Кабинет покупателя</span>
+        <label
+          >Сценарий
+          <select id="state" aria-label="Сценарий заявки">
+            <option>Заявка принята</option>
+            <option selected>Подбор товаров</option>
+            <option>Подбор завершён</option>
+            <option>Счёт оплачен</option>
+          </select></label
+        >
+      </div>
+    </header>
+    <main class="wrap">
+      <h1>Заявка <span id="number"></span></h1>
+      <details>
+        <summary id="buyer"></summary>
+        <div id="payer"></div>
+      </details>
+      <div id="summary" aria-live="polite"></div>
+      <section id="goods">
+        <div class="tools">
+          <h2>Состав заявки</h2>
+          <div id="filters" role="group" aria-label="Фильтр позиций"></div>
+        </div>
+        <div class="legend row">
+          <span>В вашей заявке</span><span>Предложение поставщика</span
+          ><span>Кол-во</span><span>Цена за ед.</span><span>Сумма</span
+          ><span>Отгрузка</span>
+        </div>
+        <div id="items" aria-live="polite"></div>
+      </section>
+      <footer>Гектор · Кабинет покупателя <span>Учебные данные</span></footer>
+    </main>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
